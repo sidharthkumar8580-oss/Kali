@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#09090f">
+  <title>Ankit Kryptex Video AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div class="brand"><span class="mark">AK</span><div><b>Ankit Kryptex</b><small>VIDEO AI STUDIO</small></div></div><span id="engineBadge" class="badge">Checking engine…</span></header>
+    <section class="hero"><p class="eyebrow">YOUR CREATIVE WORKSPACE</p><h1>Turn ideas into <em>motion.</em></h1><p class="sub">A self-hosted video AI workspace. Connect your own GPU engine to generate videos.</p></section>
+    <section class="panel">
+      <div class="tabs"><button class="tab active" data-mode="text">Text to Video</button><button class="tab" data-mode="image">Image to Video</button></div>
+      <label for="prompt">Describe your video</label>
+      <textarea id="prompt" maxlength="2000" placeholder="A cinematic shot of a futuristic city at sunrise…"></textarea>
+      <div id="imageField" class="image-field hidden"><label for="imageUrl">Reference image URL</label><input id="imageUrl" type="url" placeholder="https://…"></div>
+      <div class="controls">
+        <div><label for="duration">Duration</label><select id="duration"><option value="15">15 seconds</option><option value="10">10 seconds</option><option value="5">5 seconds</option></select></div>
+        <div><label for="ratio">Aspect ratio</label><select id="ratio"><option>9:16</option><option>16:9</option><option>1:1</option></select></div>
+      </div>
+      <button id="generate" class="generate">Generate video <span>→</span></button>
+      <p id="message" class="message">The generation engine is not connected yet.</p>
+    </section>
+    <section class="status-card"><div class="status-dot"></div><div><b>Engine status</b><p id="engineText">Checking whether a GPU worker is connected…</p></div></section>
+    <footer>AN KIT KR YPTEX · SELF-HOSTED PROJECT · NO PAID VIDEO API</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
